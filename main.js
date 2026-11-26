@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var message = document.getElementById('cf-message').value.trim();
 
       var body = 'Nama: ' + name + '%0D%0AEmail: ' + email + '%0D%0A%0D%0A' + encodeURIComponent(message);
-      var mailto = 'mailto:bemfik@ubl.ac.id?subject=' + encodeURIComponent(subject) + '&body=' + body;
+      var mailto = 'mailto:bemfikubl708@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + body;
       window.location.href = mailto;
     });
   }
